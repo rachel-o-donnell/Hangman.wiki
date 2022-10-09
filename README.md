@@ -9,25 +9,39 @@ Link to live site: here
 
 This game is based on the classic pen and paper game. Lots of info can be found on [Wikipedia](https://en.wikipedia.org/wiki/Hangman_(game))
  
-In this version ...
-
-- List item
+In this version:
+* There are three options of levels to play:
+    
+      Easy contains words that are 4-6 letters long.
+      
+      Medium contains words that are 7-9 letters long.
+        
+      Hard contains words that are 10-14 letters long. 
+* Once your difficulty is decided a  word is picked by your opponent (the computer).
+* You must try to guess a given word one letter at a time.
+* The word is displayed explaining how long the word is and by "_ ": an underscore with a space after to make it easier to read. 
+  eg. "The word is a 5 letter word: word "Apple" = " _ _ _ _ _ "
+* You have 7 body parts meaning you can only have 6 wrong answers or you will die.
+* You can guess as many correct letters as needed 
+* There is an option to get a clue - a "hail Mary" when you only have 2 body parts left. You can sacrifice the next body part in order to 
+  reveal one letter in the word, but it means you can only answer correctly after that clue as the next wrong answer will kill you. 
+* You have the option to play again one the game is over.
+  
 
 **User Stories:**
 
-As a user I can enter my initials so I can personalise my experience.
-As a user I can choose different difficulties so I can challenge myself further when I am ready.
-As a user I can see my score go up and my answer button turn red or green so I can see if I have answered correctly.
-As a user I can control when I see the next question so I can study the answer if I have answered incorrectly.
-As a user I can press the next button so I skip a question if I dont want to guess.
-As a user I can play again immediately so I can see if I can beat my last score.
-As a user I can click the home button so I can exit to the home screen if I no longer want to play or want to change difficulty.
+* As a user I can choose different difficulties so I can challenge myself further when I am ready.
+* As a user I can see if I have answered correctly/ incorrectly by the visual display as well as the text confirmation.
+* As a user I can get a hint if I am near death.
+* As a user I can decide whether to read the rules or not.
+* As a user I can play again immediately if I win or die.
+* As a user I can follow a storyline as I play the game.
 
 ## Wireframes:
 
 ## Flowchart:
 
-My initial game flowchart. I have added some features and left others for future features.
+My initial game flowchart is found below. I have added some features and left others for future features as I developed the game.
 
 [Flowchart](https://lucid.app/publicSegments/view/3f857a61-a4ae-4940-b915-0afb5bbec384)
 ##  **Features**
@@ -37,14 +51,21 @@ Existing Features
 
 Future Features
 
- -   
+* Make it personal - add username
+* Create html and css display
+* Option to show either available letters or used letters
+* Separate out words that have multiple instances of one letter to add into different categories (eg move from hard to medium)
+* Add option to guess full word
+* Add opening display, win and loose display 
+
 ## TECHNOLOGIES USED: 
 ## **Data Model**
+Python
 
 ## **Testing**
 | Feature|  Expectation | Action |  Result |
 |--|--||--|--|
-|  |  ||  |  |
+| Rules |  ||  |  |
 
 |--|--|
 |  |  |
@@ -57,7 +78,24 @@ Bugs
 
 Solved Bugs
 
- 1. List item
+1. program was printing/returning multiple words (the ones that had 4 letters etc and Then the last one.) Properly indented te print statement to fix. 
+
+1. variables needed to be changed to global to access and word in play needed to be changed to capitals to recognise a correct ans
+
+
+1. After guessing a letter you could add in a number or symbol and get the message that you already used that letter instead of knowing it was not a letter. I added a condition to make sure it was alpha and that it was not in available letters
+ 
+1. choose_valid_word was messed up because I had and statements instead of or. Fixed the min and max of each length word also word area is not being completed immediately.
+
+1. word_area delay in printing - moved order in start_game around so word area would update before being
+
+1. adding for loops to all functions with input - welcome, get_clue and end_message and choose_level??? with input to ensure they loop until they get a valid ans
+
+1. unnumbered bug that was fixed during a big clean up - my \ neaded to be \\ in order to not break the lines in graphics.
+
+ figuring out how to connect the words inside the base of the display was lengthy!
+
+ if you input the and invalid y/n at rules a 2nd time it 
 
 Remaining bugs
 
@@ -103,6 +141,7 @@ https://cplusplus.com/forum/beginner/100126/
 credit
 https://thispointer.com/python-how-to-remove-characters-from-a-string-by-index/ getting the index of the guess letter and removing it from a str.
 https://www.programiz.com/python-programming/methods/string/index finding the index of the guess 
+
 ## RESOURCES USED:
 
 * Stack Overflow
@@ -111,10 +150,13 @@ https://www.programiz.com/python-programming/methods/string/index finding the in
 * Mdn web docs
 * Youtube
 * Lucid - flowcharts
+
 * Devtools
 * Flex froggy
 * Grid Garden
-* Open Trivia Database 
-* Quora
 * Unicorn revealer.
 ---
+
+***
+
+***
