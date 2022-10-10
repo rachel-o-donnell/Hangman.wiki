@@ -144,7 +144,12 @@ Python
 
 ## **Deployment**
 
- - List item
+ - Fork or clone this repository.
+ - Create a new Heroku app 
+ - Add a config var with key Port and value 8000 
+ - Set the buildbacks to Python and NodeJS in that order
+ - Link the Heroku app to the repository
+ - Click deploy.
 
 ## **Credits**
 
